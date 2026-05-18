@@ -13,9 +13,9 @@ Ralph Rieder works at the intersection of green infrastructure, ecological desig
 
 ## Find Ralph Rieder elsewhere
 
-- [LinkedIn](https://www.linkedin.com/in/ralph-rieder-50305a3a8)
+- [Ralph Rieder LinkedIn](https://www.linkedin.com/in/ralph-rieder-50305a3a8)
 - [Medium](https://medium.com/@ralphrieder8)
 - [Substack](https://ralphrieder.substack.com)
 - [Podcast – One Brick at a Time](https://podcasts.apple.com/us/podcast/ralph-rieder-one-brick-at-a-time/id1877481773)
 - [Website](https://ralphrieder.mystrikingly.com)
-- [Website](https://www.ralph-rieder.com/)
+- [Ralph Rieder Official Website](https://www.ralph-rieder.com/)

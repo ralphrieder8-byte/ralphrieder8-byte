@@ -18,3 +18,4 @@ Ralph Rieder works at the intersection of green infrastructure, ecological desig
 - [Substack](https://ralphrieder.substack.com)
 - [Podcast – One Brick at a Time](https://podcasts.apple.com/us/podcast/ralph-rieder-one-brick-at-a-time/id1877481773)
 - [Website](https://ralphrieder.mystrikingly.com)
+- [Website](https://www.ralph-rieder.com/)
